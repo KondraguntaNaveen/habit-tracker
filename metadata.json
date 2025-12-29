@@ -1,0 +1,7 @@
+{
+  "name": "Ascend: Lifelong Habit & Performance Tracker",
+  "description": "A high-performance habit tracker designed for a lifetime of growth, featuring AI coaching, consistency heatmaps, streak management, and deep productivity analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
